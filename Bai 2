@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <?php
+    $a=array("Tokyo", "Mexico City", "New York City", "Mumbai", "Seoul", "Shanghai", "Lagos", "Buenos Aires", "Cairo","London");
+    foreach($a as $i){
+        echo " $i, ";
+    }
+    sort($a);
+    echo "<br><ul>";
+        foreach($a as $i){
+        echo "<li>$i</li>";
+    }
+    echo "</ul>";
+    array_push($a,"Los Angeles","Calcutta","Osaka","Beijing");
+    sort($a);
+    echo "<br><ul>";
+        foreach($a as $i){
+        echo "<li>$i</li>";
+    }
+    echo "</ul>";       
+    ?>
+</body>
+</html>
